@@ -2,11 +2,12 @@ Este proyecto tiene como objetivo aplicar técnicas de Procesamiento de Lenguaje
 
 El sistema permite recolectar comentarios públicos desde videos de YouTube, procesarlos y clasificarlos automáticamente según su polaridad emocional.
 
-Objetivo del Proyecto:
+**Objetivo del Proyecto:**
 
 Desarrollar un modelo de análisis de sentimientos capaz de identificar patrones emocionales en comentarios de medios sociales mediante técnicas de PLN y algoritmos supervisados de Machine Learning.
 
-Tecnologías Utilizadas
+**Tecnologías Utilizadas en el proyecto:**
+
 Python
 Scikit-learn
 Pandas
@@ -15,7 +16,9 @@ Matplotlib
 Seaborn
 WordCloud
 YouTube Data API v3
-Funcionalidades
+
+**Funcionalidades del proyecto:**
+
 Extracción de comentarios desde YouTube
 Limpieza y preprocesamiento de texto
 Eliminación de stopwords
