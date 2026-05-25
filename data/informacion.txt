@@ -1,0 +1,6 @@
+Por terminos de restriccion en github para subir archivos .csv
+Se creo una carpeta de google drive a la cual se puede acceder mediante el siguiente enlace:
+https://drive.google.com/drive/folders/1WWTc61jvY8KFLhHamRbiUtHLLneNd4Io?usp=sharing
+
+En dicha carpeta se encontraran los 2 datsets necesarios para el correcto funcionamiento del proyecto
+Por lo cual deberan ser descargados y copiados en esta misma carpeta.
